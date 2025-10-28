@@ -1,0 +1,294 @@
+/* ======= RESET ======= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-image: url('chat.png');
+  opacity: 100%;
+  
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+
+
+}
+
+
+
+body {
+
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: #0078d7;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      z-index: 100;
+    }
+
+    header button {
+      background-color: #fff;
+      color: #0078d7;
+      border: none;
+      padding: 12px 28px;
+      font-size: 16px;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    header button:hover {
+      background-color: #0078d7;
+      color: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    main {
+      margin-top: 100px;
+      padding: 50px;
+      line-height: 1.6;
+      height: 2000px; /* conteúdo simulado */
+    }
+
+    footer {
+      background-color: #0078d7;
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+
+
+
+
+
+
+
+
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/*======= HEADER =======*/
+header {
+    background: #ffffff;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #222;
+}
+
+.logo span{
+    color: #008B8B;
+
+}
+
+.nav-links {`
+list-style: none;
+display: flex;
+gap: 1.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #0077ff;
+}
+
+/* ======= BOTÕES ======= */
+.btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btn-primary {
+  background: #0077ff;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #005fcc;
+}
+
+
+.btn-secondary {
+  background: #f5f5f5;
+  color: #0077ff;
+  border: 1px solid #0077ff;
+}
+
+.btn-secondary:hover {
+  background: #0077ff;
+  color: #fff;
+}
+
+/* ======= HERO ======= */
+.hero {
+  background: linear-gradient(to right, #0077ff, #00b7ff);
+  color: #ffffff;
+  text-align: center;
+  padding: 6rem 1rem;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+/* ======= PRODUTOS ======= */
+.produtos {
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.produtos h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #0077ff;
+}
+
+.produtos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 1rem;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin: 1rem 0 0.5rem;
+}
+
+
+.card p {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.preco {
+  display: block;
+  font-weight: 700;
+  color: #0077ff;
+  margin: 0.5rem 0 1rem;
+}
+
+/* ======= DEPOIMENTOS ======= */
+.depoimentos {
+  background: #d4e6ff;
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.depoimentos h2 {
+  color: #0077ff;
+  margin-bottom: 2rem;
+}
+
+.depoimentos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.depoimento {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.depoimento p {
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+/* ======= FOOTER ======= */
+footer {
+  background: #222;
+  color: #fff;
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.social a {
+  color: #00b7ff;
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+
+.social a:hover {
+  text-decoration: underline;
+}
+
+/* ======= RESPONSIVIDADE ======= */
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+}

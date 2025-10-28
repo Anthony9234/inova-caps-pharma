@@ -1,0 +1,98 @@
+:root{
+      --bg: #ffffff;
+      --card: #fbfdff;
+      --muted: #6b7280;
+      --accent: #0f766e; /* teal */
+      --accent-2: #064e3b;
+      --glass: rgba(15,118,110,0.06);
+      --radius: 12px;
+      --shadow: 0 6px 20px rgba(15,23,42,0.08);
+      --max-width: 1100px;
+      --container-pad: 24px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color-scheme: light;
+    }
+    *{box-sizing: border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background: linear-gradient(180deg,#fcfffe 0%, #f7fdfc 100%);
+      color:#0f1724;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      font-size:16px;
+    }
+    .wrap{max-width:var(--max-width);margin:0 auto;padding:40px var(--container-pad)}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .logo{display:flex;gap:14px;align-items:center}
+    .logo svg{width:52px;height:52px;border-radius:10px;box-shadow:var(--shadow);background:linear-gradient(180deg,var(--accent),var(--accent-2));padding:8px}
+    .brand{font-weight:700;font-size:18px}
+    nav{display:flex;gap:20px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    nav a.cta{background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px}
+    nav a.cta:hover{transform:translateY(-2px)}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 460px;gap:36px;align-items:center;padding:28px 0}
+    .hero-left{padding-right:6px}
+    .eyebrow{display:inline-block;background:var(--glass);color:var(--accent-2);padding:6px 10px;border-radius:999px;font-weight:700;font-size:13px;margin-bottom:18px}
+    h1{margin:0 0 14px;font-size:36px;line-height:1.05}
+    p.lead{margin:0 0 22px;color:var(--muted);max-width:60%}
+    .cta-row{display:flex;gap:12px;align-items:center}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:10px;border:0;font-weight:700;cursor:pointer}
+    .btn-primary{background:var(--accent);color:white;box-shadow:0 8px 28px rgba(15,118,110,0.14)}
+    .btn-outline{background:transparent;border:1px solid rgba(15,118,110,0.12);color:var(--accent-2)}
+
+    /* Hero card */
+    .hero-card{background:var(--card);border-radius:18px;padding:20px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
+    .pill-list{display:flex;flex-wrap:wrap;gap:10px}
+    .pill{display:inline-flex;gap:8px;align-items:center;padding:8px 10px;border-radius:999px;background:#fff;border:1px solid rgba(15,118,110,0.06)}
+    .stats{display:flex;gap:12px;justify-content:space-between;margin-top:8px}
+    .stat{flex:1;text-align:center}
+    .stat strong{display:block;font-size:18px}
+
+    /* Sections */
+    section{padding:36px 0;border-top:1px solid rgba(15,23,42,0.04)}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:white;border-radius:14px;padding:20px;box-shadow:var(--shadow)}
+    .card h3{margin-top:0}
+
+    /* Quality and process */
+    .process{display:flex;gap:18px;align-items:flex-start}
+    .step{background:var(--card);padding:16px;border-radius:12px;flex:1}
+    .step h4{margin:8px 0}
+
+    /* Contact */
+    .contact{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:start}
+    form{background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow)}
+    label{display:block;font-size:14px;margin-bottom:6px;color:var(--muted)}
+    input,textarea,select{width:100%;padding:12px;border-radius:10px;border:1px solid rgba(15,23,42,0.06);outline:none;font-size:15px}
+    textarea{min-height:120px;resize:vertical}
+    .muted{color:var(--muted);font-size:14px}
+
+    /* Footer */
+    footer{padding:28px 0;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;}
+      .hero-card{order:2}
+      p.lead{max-width:100%}
+      .grid-3{grid-template-columns:repeat(2,1fr)}
+      .contact{grid-template-columns:1fr}
+    }
+    @media (max-width:560px){
+      header{flex-direction:column;gap:12px;align-items:flex-start}
+      nav{gap:10px}
+      .grid-3{grid-template-columns:1fr}
+      h1{font-size:26px}
+      .wrap{padding:20px 16px}
+    }
+
+    /* Small accessibility focus states */
+    a:focus, button:focus, input:focus, textarea:focus{box-shadow:0 0 0 4px rgba(15,118,110,0.08)}
+
+    
